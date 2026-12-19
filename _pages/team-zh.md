@@ -62,6 +62,10 @@ _styles: |
     </div>
   </div>
 
+</div>
+
+<div class="page-section">
+  <h2>校友</h2>
   <div class="team-card card p-3">
     <div class="team-card-photo">
       {% include figure.liquid loading="eager" path="assets/img/sicheng_lai.jpg" class="img-fluid z-depth-1 rounded" alt="赖思澄" %}
