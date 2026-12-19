@@ -6,4 +6,4 @@ related_posts: false
 lang: zh
 ---
 
-🎉🎉欢迎陈宗明加入实验室，担任助理研究员（Assistant Investigator）！陈宗明来自上海科技大学。
+🎉🎉欢迎陈宗明加入实验室，担任助理研究员！陈宗明来自上海科技大学。
